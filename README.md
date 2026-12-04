@@ -24,3 +24,6 @@
 2. В файле hosts прописан адрес `127.0.0.1 de-prep.local`.
 3. В настройках Apache (httpd-vhosts.conf) создан виртуальный хост, который смотрит на папку `D:/de-prep-2027/site`.
 4. В браузере открываем `http://de-prep.local`.
+
+##Прототипы интерфейса (Figma)
+https://www.figma.com/design/OwIzNR6M4b9SITrM6DAzfU/UI-Kit?node-id=0-1&t=plx3Pa8dzFZXE7Rz-1
