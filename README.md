@@ -21,9 +21,8 @@
 
 ## Как это запустить
 1. Открыть XAMPP Control Panel и нажать Start у Apache и MySQL.
-2. В файле hosts прописан адрес `127.0.0.1 de-prep.local`.
-3. В настройках Apache (httpd-vhosts.conf) создан виртуальный хост, который смотрит на папку `D:/de-prep-2027/site`.
-4. В браузере открываем `http://de-prep.local:8080`.
+2. В настройках Apache (httpd-vhosts.conf) создан виртуальный хост, который смотрит на папку `D:/de-prep-2027/site`.
+3. В браузере открываем `http://de-prep.localtest.me:8080`.
 
 ##Прототипы интерфейса (Figma)
 https://www.figma.com/design/OwIzNR6M4b9SITrM6DAzfU/prototype?node-id=0-1&t=EcqrdHaEt14lMEwz-1

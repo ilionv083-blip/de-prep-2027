@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Курсы — Языковой портал</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__row">
+            <a href="index.html" class="logo">Языковой портал</a>
+            
+
+            <button class="burger" id="burger-btn" aria-label="Открыть меню">☰</button>
+            
+            <nav class="nav" id="main-nav">
+                <a href="index.html">Главная</a>
+                <a href="courses.html">Курсы</a>
+                <a href="signup.html" class="btn btn--small">Записаться</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="courses-section">
+            <div class="container">
+                <h1 class="page-title">Наши курсы</h1>
+                <p class="subtitle" style="text-align: center;">Выберите подходящую программу</p>
+                
+                <div class="courses">
+
+                    <article class="course-card">
+                        <img src="img/english.jpg" alt="Занятие английским в группе">
+                        <div class="course-card__body">
+                            <h3>Английский. Общий</h3>
+                            <p class="course-card__price">от 6 900 ₽ / мес</p>
+                            <p>Группы 6-8 человек, 2 занятия в неделю, квалифицированные педагоги с опытом за рубежом.</p>
+                            <a href="signup.html" class="btn btn--small">Записаться</a>
+                        </div>
+                    </article>
+
+                    <!-- Карточка 2 -->
+                    <article class="course-card">
+                        <img src="img/spanish.jpg" alt="Занятие испанским языком">
+                        <div class="course-card__body">
+                            <h3>Испанский для путешествий</h3>
+                            <p class="course-card__price">от 7 500 ₽ / мес</p>
+                            <p>Разговорный испанский для комфортного общения в поездках.</p>
+                            <a href="signup.html" class="btn btn--small">Записаться</a>
+                        </div>
+                    </article>
+
+
+                    <article class="course-card">
+                        <img src="img/chinese.jpg" alt="Урок китайского языка">
+                        <div class="course-card__body">
+                            <h3>Китайский с носителем</h3>
+                            <p class="course-card__price">от 8 000 ₽ / мес</p>
+                            <p>Постановка тонов, иероглифика и разговорная практика с носителем.</p>
+                            <a href="signup.html" class="btn btn--small">Записаться</a>
+                        </div>
+                    </article>
+
+
+                    <article class="course-card">
+                        <img src="img/italian.jpg" alt="Курс итальянского языка">
+                        <div class="course-card__body">
+                            <h3>Итальянский для продвинутых</h3>
+                            <p class="course-card__price">от 7 000 ₽ / мес</p>
+                            <p>Совершенствование разговорной речи и изучение культуры Италии.</p>
+                            <a href="signup.html" class="btn btn--small">Записаться</a>
+                        </div>
+                    </article>
+                </div>
+
+<section class="calculator">
+    <h2>Калькулятор стоимости</h2>
+    <div class="calculator__grid">
+        <div class="calc-group">
+            <label>Продолжительность занятия</label>
+            <select class="calc-input">
+                <option>45 минут</option>
+                <option>60 минут</option>
+                <option>90 минут</option>
+            </select>
+        </div>
+        <div class="calc-group">
+            <label>Количество занятий</label>
+            <select class="calc-input">
+                <option>4 занятия</option>
+                <option>8 занятий</option>
+                <option>12 занятий</option>
+            </select>
+        </div>
+        <div class="calc-group">
+            <label>Тариф</label>
+            <select class="calc-input">
+                <option>Выгодный (без отмен)</option>
+                <option>Комфортный (можно отменять)</option>
+                <option>Усиленный (с методистом)</option>
+            </select>
+        </div>
+    </div>
+    <div class="calculator__result">
+        <button class="btn btn--cta" style="animation: none;">Рассчитать</button>
+        <span class="calc-total">Итого: 12 000 ₽</span>
+    </div>
+</section>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <address>
+
+
+г. Москва, ул. Пушкина, д. 10 · +7 (999) 123-45-67 · info@langportal.ru
+            </address>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
