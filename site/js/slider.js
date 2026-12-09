@@ -1,54 +1,36 @@
+document.addEventListener('DOMContentLoaded', () => {
 
-const reviews = [
-    {
-        name: "Анна Иванова",
-        course: "Курс испанского",
-        text: "Отличная школа! Очень нравится преподаватель, занятия проходят легко и интересно.",
-        img: "img/avatar1.jpg" 
-    },
-    {
-        name: "Дмитрий Смирнов",
-        course: "Бизнес-английский",
-        text: "Очень удобный график. Занимаюсь индивидуально, прогресс чувствуется уже через месяц!",
-        img: "img/avatar2.jpg" 
-    },
-    {
-        name: "Елена Попова",
-        course: "Китайский язык",
-        text: "Сдала экзамен на отлично! Огромное спасибо педагогам за терпение и качественную подготовку.",
-        img: "img/avatar3.jpg" 
+    const track = document.querySelector('.slider__track');
+    
+
+    if (!track) return; 
+
+    let index = 0;
+    const slides = track.children.length;
+    const dots = document.querySelectorAll('.slider__dot');
+    const prevBtn = document.querySelector('.slider__prev');
+    const nextBtn = document.querySelector('.slider__next');
+    const box = document.querySelector('.slider');
+
+    function go(i) {
+        index = (i + slides) % slides;
+        track.style.transform = 'translateX(-' + index * 100 + '%)';
+        dots.forEach((d, k) => d.classList.toggle('active', k === index));
     }
-];
-
-let currentIndex = 0;
-
-// 2. Находим элементы на странице по их ID
-const nameEl = document.getElementById('rev-name');
-const courseEl = document.getElementById('rev-course');
-const textEl = document.getElementById('rev-text');
-const avatarEl = document.getElementById('rev-avatar'); 
 
 
-function showReview(index) {
-    nameEl.textContent = reviews[index].name;
-    courseEl.textContent = reviews[index].course;
-    textEl.textContent = reviews[index].text;
-    avatarEl.src = reviews[index].img;
-}
+    if (prevBtn) prevBtn.addEventListener('click', () => go(index - 1));
+    if (nextBtn) nextBtn.addEventListener('click', () => go(index + 1));
+    dots.forEach((d, k) => d.addEventListener('click', () => go(k)));
 
-document.getElementById('btn-prev').addEventListener('click', () => {
-    currentIndex--;
-    if (currentIndex < 0) {
-        currentIndex = reviews.length - 1;
+
+    let timer = setInterval(() => go(index + 1), 4000);
+    
+    if (box) {
+        box.addEventListener('mouseenter', () => clearInterval(timer));
+        box.addEventListener('mouseleave', () => {
+            clearInterval(timer);
+            timer = setInterval(() => go(index + 1), 4000);
+        });
     }
-    showReview(currentIndex);
-});
-
-
-document.getElementById('btn-next').addEventListener('click', () => {
-    currentIndex++;
-    if (currentIndex >= reviews.length) {
-        currentIndex = 0;
-    }
-    showReview(currentIndex);
 });

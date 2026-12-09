@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Курсы - Тайм-трайл</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; }
+        .nav { padding: 20px; background: #eee; margin-bottom: 20px; }
+        .card { border: 1px solid #ccc; padding: 10px; width: 200px; display: inline-block; margin: 10px; }
+        .calc { margin-top: 30px; padding: 20px; background: #f9f9f9; }
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <a href="index.html">Главная</a> | <a href="courses.html">Курсы</a>
+    </div>
+
+    <h1>Наши курсы</h1>
+    <div class="card"><h3>Английский</h3><p>1500 руб</p></div>
+    <div class="card"><h3>Испанский</h3><p>1400 руб</p></div>
+
+    <div class="calc">
+        <h3>Калькулятор</h3>
+        <label>Кол-во занятий: <input type="number" id="count" value="1"></label>
+        
+
+        <h2>Итого: <span id="total">1000</span> ₽</h2>
+    </div>
+
+    <script>
+
+        const input = document.getElementById('count');
+        input.addEventListener('input', () => {
+            let total = (input.value || 0) * 1000; // 1 занятие = 1000 руб
+            document.getElementById('total').innerText = total;
+        });
+    </script>
+</body>
+</html>

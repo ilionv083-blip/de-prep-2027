@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Тайм-трайл</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; }
+        .nav { padding: 20px; background: #eee; margin-bottom: 20px; }
+        .btn { padding: 10px 20px; background: #FFD700; text-decoration: none; color: black; border-radius: 5px; border: none; cursor: pointer;}
+        
+        /* Анимация пульсации */
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+        .animated-btn { animation: pulse 2s infinite; }
+
+        /* Слайдер */
+        .slider { width: 300px; height: 100px; margin: 20px auto; background: #f0f0f0; border: 1px solid #ccc; display: flex; align-items: center; justify-content: center; font-size: 24px;}
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <a href="index.html">Главная</a> | <a href="courses.html">Курсы</a>
+    </div>
+
+    <h1>Говорите с миром на его языке</h1>
+    <button class="btn animated-btn">Записаться</button>
+
+    <div class="slider" id="slider">Отзыв 1</div>
+    <button class="btn" onclick="prev()">Назад</button>
+    <button class="btn" onclick="next()">Вперед</button>
+
+    <script>
+        let current = 1;
+        function next() {
+            current = current === 1 ? 2 : 1;
+            document.getElementById('slider').innerText = "Отзыв " + current;
+        }
+        function prev() { next(); } // Тупо переключаем туда-сюда
+    </script>
+</body>
+</html>

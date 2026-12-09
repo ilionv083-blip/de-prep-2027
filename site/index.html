@@ -58,27 +58,53 @@
                 </div>
             </div>
         </section>
-        <section class="reviews">
+ 
+<section class="reviews">
     <div class="container">
         <h2>Отзывы наших учеников</h2>
         
-        <div class="slider-container">
+        <div class="slider">
 
-            <button class="slider-btn" id="btn-prev" aria-label="Предыдущий отзыв">&lt;</button> 
-            
-            <div class="review-wrapper">
-            <img src="img/avatar1.jpg" alt="Фото Анны Ивановой" class="avatar" id="rev-avatar">
-                <div class="review-content">
+            <div class="slider__track">
 
-                    <h3 id="rev-name">Анна Иванова</h3>
-                    <p class="course-name" id="rev-course">Курс английского</p>
-                    <p class="review-text" id="rev-text">Отличная школа! Очень нравится преподаватель, занятия проходят легко и интересно. За 3 месяца уже могу свободно общаться в путешествиях!</p>
+                <div class="slider__slide">
+                    <img src="img/avatar1.jpg" alt="Анна" class="avatar">
+                    <div class="review-content">
+                        <h3>Анна Иванова</h3>
+                        <p class="course-name">Курс испанского</p>
+                        <p class="review-text">Отличная школа! Очень нравится преподаватель.</p>
+                    </div>
+                </div>
+                <!-- Слайд 2 -->
+                <div class="slider__slide">
+                    <img src="img/avatar2.jpg" alt="Дмитрий" class="avatar">
+                    <div class="review-content">
+                        <h3>Дмитрий Смирнов</h3>
+                        <p class="course-name">Бизнес-английский</p>
+                        <p class="review-text">Очень удобный график. Прогресс чувствуется через месяц!</p>
+                    </div>
+                </div>
+                <!-- Слайд 3 -->
+                <div class="slider__slide">
+                    <img src="img/avatar3.jpg" alt="Елена" class="avatar">
+                    <div class="review-content">
+                        <h3>Елена Попова</h3>
+                        <p class="course-name">Китайский язык</p>
+                        <p class="review-text">Сдала экзамен на отлично! Спасибо педагогам.</p>
+                    </div>
                 </div>
             </div>
 
+            <button class="slider__prev">&lt;</button>
+            <button class="slider__next">&gt;</button>
 
-            <button class="slider-btn" id="btn-next" aria-label="Следующий отзыв">&gt;</button>
+            <div class="slider__dots">
+                <span class="slider__dot active"></span>
+                <span class="slider__dot"></span>
+                <span class="slider__dot"></span>
+            </div>
         </div>
+
     </div>
 </section>
     </main>
