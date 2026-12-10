@@ -543,7 +543,7 @@ body {
     color: var(--text);
 }
 
-/* Результат */
+
 .calculator__result {
     display: flex;
     align-items: center;
@@ -571,4 +571,76 @@ body {
     .tariff-options {
         flex-direction: column; 
     }
+}
+
+.form-container {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: var(--surface);
+    padding: 40px;
+    border-radius: 24px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.field {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.field label {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text);
+}
+
+.field label i {
+    color: #E53935; 
+    font-style: normal;
+}
+
+.field input, 
+.field select {
+    padding: 14px 16px;
+    border: 1px solid #D1D1D1;
+    border-radius: 8px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    background-color: #FFFFFF;
+    transition: border-color 0.3s ease;
+}
+
+.field input:focus, 
+.field select:focus {
+    outline: none;
+    border-color: var(--primary);
+}
+
+
+.field--checkbox label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 400;
+    cursor: pointer;
+}
+.field--checkbox input {
+    width: 20px;
+    height: 20px;
+    accent-color: var(--primary);
+}
+
+
+.field__error {
+    color: #E53935;
+    font-size: 13px;
+    margin: 0;
+    min-height: 18px;
+}
+
+.field--error input, 
+.field--error select {
+    border-color: #E53935;
+    background-color: #FFF8F8;
 }

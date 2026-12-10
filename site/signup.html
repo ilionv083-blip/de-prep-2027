@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Запись на бесплатный урок — Языковой портал</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__row">
+            <a href="index.html" class="logo">Языковой портал</a>
+            <button class="burger" id="burger-btn" aria-label="Открыть меню">☰</button>
+            <nav class="nav" id="main-nav">
+                <a href="index.html">Главная</a>
+                <a href="courses.html">Курсы</a>
+                <a href="signup.html" class="btn btn--small">Записаться</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container" style="padding-top: 50px; padding-bottom: 50px;">
+        <div class="form-container">
+            <h1 class="page-title" style="text-align: center; margin-bottom: 30px;">Запись на бесплатный урок</h1>
+            
+            <form id="signup" novalidate>
+
+                <div class="field">
+                    <label for="fio">ФИО <i>*</i></label>
+                    <input id="fio" name="fio" type="text" required placeholder="Иванов Иван Иванович" autocomplete="name">
+                    <p class="field__error" role="alert"></p>
+                </div>
+
+
+                <div class="field">
+                    <label for="phone">Телефон <i>*</i></label>
+                    <input id="phone" name="phone" type="tel" required placeholder="+7(___) ___-__-__" autocomplete="tel">
+                    <p class="field__error" role="alert"></p>
+                </div>
+
+
+                <div class="field">
+                    <label for="email">Электронная почта <i>*</i></label>
+                    <input id="email" name="email" type="email" required placeholder="you@example.ru" autocomplete="email">
+                    <p class="field__error" role="alert"></p>
+                </div>
+
+
+                <div class="field">
+                    <label for="course">Курс <i>*</i></label>
+                    <select id="course" name="course" required>
+                        <option value="">— выберите курс —</option>
+                        <option value="english">Английский. Общий</option>
+                        <option value="spanish">Испанский для путешествий</option>
+                        <option value="chinese">Китайский с носителем</option>
+                        <option value="italian">Итальянский для продвинутых</option>
+                    </select>
+                    <p class="field__error" role="alert"></p>
+                </div>
+
+                <!-- Чекбокс -->
+                <div class="field field--checkbox">
+                    <label>
+                        <input type="checkbox" id="consent" required>
+                        Согласен на обработку персональных данных
+                    </label>
+                    <p class="field__error" role="alert"></p>
+                </div>
+
+                <button type="submit" class="btn btn--cta" style="width: 100%; margin-top: 20px;">Записаться</button>
+            </form>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <address>г. Москва, ул. Пушкина, д. 10 · +7 (999) 123-45-67 · info@langportal.ru</address>
+        </div>
+    </footer>
+
+
+    <script src="js/main.js"></script>
+    <script src="js/signup.js"></script>
+</body>
+</html>
