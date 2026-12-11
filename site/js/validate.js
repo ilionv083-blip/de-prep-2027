@@ -69,17 +69,38 @@ function validate() {
 }
 
 
+async function sendToServer() {
+    try {
+        const res = await fetch('server/save.php', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+                fio: fio.value.trim(),
+                phone: phone.value,
+                email: email.value.trim(),
+                course_id: +course.value
+            })
+        });
+        
+        const data = await res.json();
+        
+        if (data.ok) {
+            alert('Вы успешно записаны! Наш менеджер свяжется с вами.');
+            form.reset();
+            [fio, phone, email, course, consent].forEach(el => setError(el));
+        } else {
+            Object.entries(data.errors).forEach(([key, msg]) => {
+                let fieldEl = key === 'course' ? course : document.getElementById(key);
+                if (fieldEl) setError(fieldEl, msg);
+            });
+        }
+    } catch (err) {
+        alert('Сервер недоступен. Попробуйте еще раз.');
+    }
+}
+
 form.addEventListener('submit', (e) => {
     e.preventDefault();
-    
     if (!validate()) return; 
-    
-
-    alert('Вы успешно записаны! Наш менеджер свяжется с вами.');
-    form.reset();
-});
-
-
-[fio, phone, email, course, consent].forEach(el => {
-    el.addEventListener('blur', validate);
+    sendToServer(); 
 });

@@ -25,52 +25,53 @@
         <div class="form-container">
             <h1 class="page-title" style="text-align: center; margin-bottom: 30px;">Запись на бесплатный урок</h1>
             
-            <form id="signup" novalidate>
+           <form id="signup" novalidate>
 
-                <div class="field">
-                    <label for="fio">ФИО <i>*</i></label>
-                    <input id="fio" name="fio" type="text" required placeholder="Иванов Иван Иванович" autocomplete="name">
-                    <p class="field__error" role="alert"></p>
-                </div>
-
-
-                <div class="field">
-                    <label for="phone">Телефон <i>*</i></label>
-                    <input id="phone" name="phone" type="tel" required placeholder="+7(___) ___-__-__" autocomplete="tel">
-                    <p class="field__error" role="alert"></p>
-                </div>
+    <div class="field">
+        <label for="fio">ФИО <i>*</i></label>
+        <input id="fio" name="fio" type="text" required placeholder="Иванов Иван Иванович" autocomplete="name">
+        <p class="field__error" role="alert"></p>
+    </div>
 
 
-                <div class="field">
-                    <label for="email">Электронная почта <i>*</i></label>
-                    <input id="email" name="email" type="email" required placeholder="you@example.ru" autocomplete="email">
-                    <p class="field__error" role="alert"></p>
-                </div>
+    <div class="field">
+        <label for="phone">Телефон <i>*</i></label>
+        <input id="phone" name="phone" type="tel" required placeholder="+7(___) ___-__-__" autocomplete="tel">
+        <p class="field__error" role="alert"></p>
+    </div>
 
 
-                <div class="field">
-                    <label for="course">Курс <i>*</i></label>
-                    <select id="course" name="course" required>
-                        <option value="">— выберите курс —</option>
-                        <option value="english">Английский. Общий</option>
-                        <option value="spanish">Испанский для путешествий</option>
-                        <option value="chinese">Китайский с носителем</option>
-                        <option value="italian">Итальянский для продвинутых</option>
-                    </select>
-                    <p class="field__error" role="alert"></p>
-                </div>
+    <div class="field">
+        <label for="email">Электронная почта <i>*</i></label>
+        <input id="email" name="email" type="email" required placeholder="you@example.ru" autocomplete="email">
+        <p class="field__error" role="alert"></p>
+    </div>
 
-                <!-- Чекбокс -->
-                <div class="field field--checkbox">
-                    <label>
-                        <input type="checkbox" id="consent" required>
-                        Согласен на обработку персональных данных
-                    </label>
-                    <p class="field__error" role="alert"></p>
-                </div>
 
-                <button type="submit" class="btn btn--cta" style="width: 100%; margin-top: 20px;">Записаться</button>
-            </form>
+    <div class="field">
+        <label for="course">Курс <i>*</i></label>
+        <select id="course" name="course" required>
+            <option value="">— выберите курс —</option>
+            <option value="1">Английский. Общий</option>
+            <option value="2">Английский. Разговорный</option>
+            <option value="3">Немецкий. Старт</option>
+            <option value="4">Испанский. Интенсив</option>
+            <option value="5">Китайский. HSK 1</option>
+        </select>
+        <p class="field__error" role="alert"></p>
+    </div>
+
+
+    <div class="field field--checkbox">
+        <label>
+            <input type="checkbox" id="consent" required>
+            Согласен на обработку персональных данных
+        </label>
+        <p class="field__error" role="alert"></p>
+    </div>
+
+    <button type="submit" class="btn btn--cta" style="width: 100%; margin-top: 20px;">Записаться</button>
+</form>
         </div>
     </main>
 
